@@ -9,7 +9,7 @@ They are the flagship. The owner judges them from the visitor's seat: is it prof
 
 > A service page shows a tool in a window. A product page stages **how the product works inside**, in a form only that product could have, and the visitor's hand changes the ending.
 
-Review 12 rejected the first build of all five pages as "AI slop". The pages were the same object five times over: a pill eyebrow, a centred H2, a dark rounded box with small redrawn dashboard parts inside. Nothing was bigger than a card. The characters were crude grey capsules and the icons were off-family. Creative direction is drafted with an adviser model (owner choice: Claude Fable 5.2, effort xhigh) before planning. Brief it with the owner's review in full. The builder still owns the plan, the self-score (aim for 9 on creativity) and the proof gate.
+Review 12 rejected the first build of all five pages as "AI slop". The pages were the same object five times over: a pill eyebrow, a centred H2, a dark rounded box with small redrawn dashboard parts inside. Nothing was bigger than a card. The characters were crude grey capsules and the icons were off-family. Creative direction is drafted before planning, briefed with the owner's review in full. **Never use a Fable model for this or any other subagent** unless the owner names Fable in their own message (owner, 2026-12-04: Fable subagents exhausted the subscription rate limit); use the session's default model. The builder still owns the plan, the self-score (aim for 9 on creativity) and the proof gate.
 
 ## 1. Principles (each with its test)
 
